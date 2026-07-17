@@ -13,6 +13,7 @@ namespace backend.Controllers
         [HttpGet]
         public IActionResult BuscarUsuario()
         {
+            // Lista para guardar as pessoas
             List<Pessoa> pessoas = new List<Pessoa>();
 
             // Cria a conexao com o banco

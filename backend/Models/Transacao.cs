@@ -6,9 +6,39 @@ public class Transacao
     public Transacao()
     {}
 
-    public int Id {get; set;}
-    public string? Descricao {get; set;} // Com o que gastou
-    public decimal Valor {get; set;}
-    public string? Tipo {get; set;} // Lucro ou despesa
-    public int PessoaId {get; set;} // FK - chave estrangeira
+    private int Id;
+    private string? Descricao; // Com o que gastou
+    private decimal Valor;
+    private string? Tipo; // Lucro ou despesa
+    private int PessoaId; // FK - chave estrangeira
+
+    public int IdT
+    {
+        get {return Id;}
+        set {this.Id = value;}
+    }
+
+    public string DescricaoT
+    {
+        get {return Descricao!;}
+        set {this.Descricao = value;}
+    }
+
+    public decimal ValorT
+    {
+        get {return Valor;}
+        set {this.Valor = value;}
+    }
+
+    public string TipoT
+    {
+        get {return Tipo!;}
+        set {this.Tipo = value;}
+    }
+
+    public int PessoaIdT
+    {
+        get {return PessoaId;}
+        set {this.PessoaId = value;}
+    }
 }
