@@ -99,10 +99,10 @@ namespace backend.Controllers
                 Transacao transacao = new Transacao();
 
                 transacao.IdT = Convert.ToInt32(ler["Id"]);
-                transacao.DescricaoT = Convert.ToString(ler["Id"])!;
-                transacao.ValorT = Convert.ToDecimal(ler["Id"]);
-                transacao.TipoT = Convert.ToString(ler["Id"])!;
-                transacao.PessoaIdT = Convert.ToInt32(ler["Id"]);
+                transacao.DescricaoT = Convert.ToString(ler["Descricao"])!;
+                transacao.ValorT = Convert.ToDecimal(ler["Valor"]);
+                transacao.TipoT = Convert.ToString(ler["Tipo"])!;
+                transacao.PessoaIdT = Convert.ToInt32(ler["PessoaId"]);
 
                 transacoes.Add(transacao);
             }

@@ -2,7 +2,7 @@ namespace backend.Models;
 
 public class RelatorioGeral
 {
-    private List<PessoaResumo> PessoasRe = new List<PessoaResumo>();
+    public List<PessoaResumo> PessoasRe {get; set;} = new List<PessoaResumo>();
     private decimal TotalGeralReceitas;
     private decimal TotalGeralDespesas;
     private decimal SaldoGeralLiquido;
@@ -15,11 +15,6 @@ public class RelatorioGeral
     public void RemoverResumo(PessoaResumo pessoaRe)
     {
         PessoasRe.Remove(pessoaRe);
-    }
-
-    public List<PessoaResumo> ObterResumos()
-    {
-        return new List<PessoaResumo>(PessoasRe); // devolve uma cópia
     }
 
     public decimal TotalGeralReceitasRG

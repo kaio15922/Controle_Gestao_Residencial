@@ -1,111 +1,204 @@
-:root {
-  --text: #6b6375;
-  --text-h: #08060d;
-  --bg: #fff;
-  --border: #e5e4e7;
-  --code-bg: #f4f3ec;
-  --accent: #aa3bff;
-  --accent-bg: rgba(170, 59, 255, 0.1);
-  --accent-border: rgba(170, 59, 255, 0.5);
-  --social-bg: rgba(244, 243, 236, 0.5);
-  --shadow:
-    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+/*index.css*/
 
-  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --mono: ui-monospace, Consolas, monospace;
-
-  font: 18px/145% var(--sans);
-  letter-spacing: 0.18px;
-  color-scheme: light dark;
-  color: var(--text);
-  background: var(--bg);
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-
-  @media (max-width: 1024px) {
-    font-size: 16px;
-  }
+/*Estilos Globais da Página*/
+body 
+{
+  background-color: #fcfbf9;
+  margin: 0;
+  color: #3e2723;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --text: #9ca3af;
-    --text-h: #f3f4f6;
-    --bg: #16171d;
-    --border: #2e303a;
-    --code-bg: #1f2028;
-    --accent: #c084fc;
-    --accent-bg: rgba(192, 132, 252, 0.15);
-    --accent-border: rgba(192, 132, 252, 0.5);
-    --social-bg: rgba(47, 48, 58, 0.5);
-    --shadow:
-      rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
-  }
-
-  #social .button-icon {
-    filter: invert(1) brightness(2);
-  }
+.container 
+{
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  max-width: 1200px; /* Limita a largura para não espalhar muito */
+  margin: 0 auto; /* Centraliza na tela */
 }
 
-#root {
-  width: 1126px;
-  max-width: 100%;
-  margin: 0 auto;
-  text-align: center;
-  border-inline: 1px solid var(--border);
-  min-height: 100svh;
+h1 
+{
+  color: #5d4037;
+  border-bottom: 3px solid #d7ccc8;
+  padding-bottom: 10px;
+}
+
+h2, h3 
+{
+  color: #795548;
+}
+
+/* Estilos Gerais das Seções */
+.secao 
+{
+  margin-bottom: 40px;
+  border: 1px solid #d7ccc8;
+  padding: 20px;
+  border-radius: 8px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 4px rgba(93, 64, 55, 0.1);
+}
+
+/* Container de inputs e botões lado a lado */
+.inputs-container 
+{
   display: flex;
-  flex-direction: column;
-  box-sizing: border-box;
+  flex-wrap: wrap; /* Quebra linha se necessário */
+  gap: 15px; /* Espaçamento entre elementos */
+  align-items: center;
 }
 
-body {
-  margin: 0;
-}
-
-h1,
-h2 {
-  font-family: var(--heading);
-  font-weight: 500;
-  color: var(--text-h);
-}
-
-h1 {
-  font-size: 56px;
-  letter-spacing: -1.68px;
-  margin: 32px 0;
-  @media (max-width: 1024px) {
-    font-size: 36px;
-    margin: 20px 0;
-  }
-}
-h2 {
-  font-size: 24px;
-  line-height: 118%;
-  letter-spacing: -0.24px;
-  margin: 0 0 8px;
-  @media (max-width: 1024px) {
-    font-size: 20px;
-  }
-}
-p {
-  margin: 0;
-}
-
-code,
-.counter {
-  font-family: var(--mono);
-  display: inline-flex;
+.inputs-container input, 
+.inputs-container select 
+{
+  padding: 10px;
+  border: 1px solid #a1887f;
   border-radius: 4px;
-  color: var(--text-h);
+  background-color: #fafafa;
+  color: #3e2723;
 }
 
-code {
-  font-size: 15px;
-  line-height: 135%;
-  padding: 4px 8px;
-  background: var(--code-bg);
+.inputs-container input:focus, 
+.inputs-container select:focus 
+{
+  border-color: #8d6e63;
+  outline: none;
+}
+
+/* Botões padrões de cadastro-ação */
+.inputs-container button, 
+.tabela button 
+{
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  border: none;
+  font-weight: bold;
+}
+
+/* Botões de 'Salvar' */
+.inputs-container button 
+{
+  background-color: #a1887f;
+  color: white;
+}
+
+.inputs-container button:hover 
+{
+  background-color: #8d6e63;
+}
+
+/* Botões de 'Excluir' na tabela*/
+.tabela button 
+{
+  background-color: #e0e0e0;
+  color: #3e2723;
+}
+
+.tabela button:hover 
+{
+  background-color: #d7ccc8;
+}
+
+
+/* Estilos das Tabelas */
+.tabela 
+{
+  width: 100%;
+  text-align: left;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  margin-top: 15px;
+}
+
+.tabela th, .tabela td 
+{
+  padding: 15px;
+  border: 1px solid #efebe9;
+}
+
+.tabela th 
+{
+  background-color: #d7ccc8;
+  color: #3e2723;
+  font-weight: bold;
+}
+
+.tabela tr:nth-child(even) 
+{
+  background-color: #fbf9f8;
+}
+
+
+/* SEÇÃO DO RELATÓRIO */
+.secao-relatorio 
+{
+  background-color: #efebe9;
+}
+
+/* Botão principal do relatório*/
+.btn-principal 
+{
+  padding: 12px 25px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  background-color: #6d4c41;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.btn-principal:hover 
+{
+  background-color: #5d4037;
+}
+
+/* Cards do Resumo Geral */
+.cards-container 
+{
+  display: flex;
+  gap: 20px;
+  margin-bottom: 25px;
+  margin-top: 20px;
+}
+
+.card 
+{
+  padding: 20px;
+  border: 1px solid #d7ccc8;
+  border-radius: 8px;
+  flex: 1;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.card h3 
+{
+  margin-top: 0;
+  color: #5d4037;
+}
+
+.card p 
+{
+  margin-bottom: 0;
+}
+
+.valor-verde 
+{
+  color: #388e3c;
+}
+
+.valor-vermelho 
+{
+  color: #d32f2f;
+}
+
+/* Ajustes na tabela de detalhamento do relatório */
+.tabela strong 
+{
+  font-size: 1.1em;
 }
