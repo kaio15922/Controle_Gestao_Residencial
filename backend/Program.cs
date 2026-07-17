@@ -1,3 +1,6 @@
 using Microsoft.Data.Sqlite;
+using backend.Data;
 
-Console.WriteLine("Boa noite");
+var banco = new DatabaseSetup();
+
+banco.InicializarBancoDeDados();
