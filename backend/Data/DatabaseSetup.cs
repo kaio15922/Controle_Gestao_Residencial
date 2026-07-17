@@ -9,14 +9,17 @@ public class DatabaseSetup
 
     public void InicializarBancoDeDados()
     {
+        // Cria e abre a conexão
         string string_conexao = "Data source=banco.db";
 
         using var conexao = new SqliteConnection(string_conexao);
 
         conexao.Open();
 
+        // Gerenciar os comandos
         var comando = conexao.CreateCommand();
 
+        // Criando primeira tabela e executa
         comando.CommandText =
         @"
         CREATE TABLE IF NOT EXISTS Pessoas
@@ -28,6 +31,7 @@ public class DatabaseSetup
 
         comando.ExecuteNonQuery();
 
+        // Criando segunda tabela e executa
         comando.CommandText =
         @"
         CREATE TABLE IF NOT EXISTS Transacoes
@@ -42,6 +46,7 @@ public class DatabaseSetup
 
         comando.ExecuteNonQuery();
 
+        // Fecha conexão
         conexao.Close();
     }
 }
