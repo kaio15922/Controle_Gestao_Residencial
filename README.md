@@ -55,3 +55,4 @@ Este projeto é dividido em duas partes:
 
 - O back-end deve estar em execução antes de utilizar o front-end.
 - Utilize dois terminais: um para a API e outro para o front-end.
+- O Banco de dados padrão do projeto está inicializado, sinta-se livre para alterá-lo
