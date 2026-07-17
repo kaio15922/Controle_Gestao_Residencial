@@ -37,10 +37,10 @@ public class DatabaseSetup
         CREATE TABLE IF NOT EXISTS Transacoes
         (
             Id INTEGER PRIMARY KEY AUTOINCREMENT,
-            Descricao TEXT,
-            Valor REAL,
-            Tipo TEXT,
-            PessoaId INTEGER,
+            Descricao TEXT NOT NULL,
+            Valor REAL NOT NULL,
+            Tipo TEXT NOT NULL,
+            PessoaId INTEGER NOT NULL,
             FOREIGN KEY(PessoaId) REFERENCES Pessoas(Id) ON DELETE CASCADE
         )";
 

@@ -6,9 +6,26 @@ public class Pessoa
     public Pessoa()
     {}
 
-    public int Id {get; set;} // PR - chave primaria
-    public string Nome {get; set;} = string.Empty;
-    public int Idade {get; set;}
+    private int Id; // PR - chave primaria
+    private string? Nome;
+    private int Idade;
 
+    public int IdP
+    {
+        get {return Id;}
+        set {this.Id = value;}
+    }
+
+    public string NomeP
+    {
+        get {return Nome!;}
+        set {this.Nome = value;}
+    }
+
+    public int IdadeP
+    {
+        get {return Idade;}
+        set {this.Idade = value;}
+    }
 }
 

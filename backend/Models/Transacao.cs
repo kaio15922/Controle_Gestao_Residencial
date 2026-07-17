@@ -7,8 +7,8 @@ public class Transacao
     {}
 
     public int Id {get; set;}
-    public string Descricao {get; set;} = string.Empty; // Com o que gastou
+    public string? Descricao {get; set;} // Com o que gastou
     public decimal Valor {get; set;}
-    public string Tipo {get; set;} = string.Empty; // Lucro ou despesa
+    public string? Tipo {get; set;} // Lucro ou despesa
     public int PessoaId {get; set;} // FK - chave estrangeira
 }
